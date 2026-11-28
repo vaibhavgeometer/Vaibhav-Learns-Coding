@@ -6,5 +6,7 @@ def is_even(a):
     elif a%2 == 1:
         return False
 
-print(is_even(0))
-print(is_even(1))
+print(is_even(292))
+print(is_even(7433))
+print(is_even(297))
+print(is_even(743))
