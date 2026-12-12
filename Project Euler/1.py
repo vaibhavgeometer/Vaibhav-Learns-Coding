@@ -1,5 +1,3 @@
-# https://projecteuler.net/problem=1
-
 def sum_of_multiples_of_3_and_5_below_1000():
     i, a = 1, 0
     while i < 1000:

@@ -1,8 +1,5 @@
-# https://projecteuler.net/problem=2
-
 def sum_of_even_fibo_nums():
-    a = [1,2]
-    b = 0
+    a, b = [1,2], 0
     while a[-1] < 4*(10**6):
         a.append(a[-1]+a[-2])
     for i in a:
